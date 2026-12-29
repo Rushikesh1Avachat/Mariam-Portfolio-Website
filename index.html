@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Mariam, a UI/UX designer and front-end developer working on mobile apps and websites.">
+    <meta name="theme-color" content="#0b0b0f">
+    <title>Mariam | UI/UX Designer &amp; Front-end Developer</title>
+
+    <!-- Sets the theme before the page paints: saved choice first, then the system setting -->
+    <script>
+        (function () {
+            var saved = null
+            try { saved = localStorage.getItem('theme') } catch (error) { }
+            var system = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+            document.documentElement.dataset.theme = saved || system
+        })()
+    </script>
+
+    <!--========== FONTS ==========-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+
+    <!--========== UNICONS ==========-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+    <!--========== BOXICONS ==========-->
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css">
+
+    <!--========== SWIPER CSS ==========-->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+
+    <!--========== MAIN CSS ==========-->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!--========== TOP BAR (small screens only) ==========-->
+    <header class="topbar">
+        <a href="#home" class="topbar__logo" aria-label="Mariam, back to top">M<span>.</span></a>
+
+        <div class="topbar__actions">
+        <button type="button" class="theme-toggle" aria-label="Switch theme"><i class="uil uil-moon" aria-hidden="true"></i></button>
+        <button type="button" class="nav__toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="sidebar">
+            <i class="bx bx-menu" aria-hidden="true"></i>
+        </button>
+        </div>
+    </header>
+
+    <!--========== SIDEBAR (opened by the hamburger button on small screens) ==========-->
+    <aside class="sidebar" id="sidebar">
+        <a href="#home" class="sidebar__logo" aria-label="Mariam, back to top">M<span>.</span></a>
+
+        <nav class="nav" aria-label="Main">
+            <ul class="nav__list">
+                <li><a href="#home" class="nav__link active-link"><i class="bx bx-home-alt" aria-hidden="true"></i><span class="nav__name">Home</span></a></li>
+                <li><a href="#about" class="nav__link"><i class="bx bx-user" aria-hidden="true"></i><span class="nav__name">About</span></a></li>
+                <li><a href="#skills" class="nav__link"><i class="bx bx-code-alt" aria-hidden="true"></i><span class="nav__name">Skills</span></a></li>
+                <li><a href="#work" class="nav__link"><i class="bx bx-briefcase" aria-hidden="true"></i><span class="nav__name">Work</span></a></li>
+                <li><a href="#services" class="nav__link"><i class="bx bx-layer" aria-hidden="true"></i><span class="nav__name">Services</span></a></li>
+                <li><a href="#contact" class="nav__link"><i class="bx bx-envelope" aria-hidden="true"></i><span class="nav__name">Contact</span></a></li>
+            </ul>
+        </nav>
+
+        <button type="button" class="theme-toggle" aria-label="Switch theme"><i class="uil uil-moon" aria-hidden="true"></i></button>
+    </aside>
+    <div class="sidebar__overlay" id="sidebar-overlay"></div>
+
+    <!--========== MAIN ==========-->
+    <main class="main" id="main">
+
+        <!--===== Home =====-->
+        <section class="home" id="home">
+            <div class="home__container container">
+                <div class="home__data">
+                    <h1 class="home__title">Hi, I'm <span>Mariam</span></h1>
+                    <p class="home__role">UI/UX designer and front-end developer</p>
+                    <p class="home__description">I design mobile apps and websites, then build them so the finished product matches the design.</p>
+
+                    <div class="home__buttons">
+                        <a href="#work" class="button">View my work <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                        <a href="#contact" class="button button--ghost">Contact me</a>
+                    </div>
+
+                    <!-- TODO: replace # with real profile links -->
+                    <div class="social">
+                        <a href="#" class="social__link" aria-label="LinkedIn"><i class="bx bxl-linkedin" aria-hidden="true"></i></a>
+                        <a href="#" class="social__link" aria-label="Dribbble"><i class="bx bxl-dribbble" aria-hidden="true"></i></a>
+                        <a href="#" class="social__link" aria-label="Behance"><i class="bx bxl-behance" aria-hidden="true"></i></a>
+                        <a href="#" class="social__link" aria-label="GitHub"><i class="bx bxl-github" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <img src="assets/img/home-img.png" alt="Portrait of Mariam" class="home__img" width="800" height="628">
+            </div>
+        </section>
+
+        <!--===== About =====-->
+        <section class="section" id="about">
+            <div class="about__container container">
+                <img src="assets/img/about-img.jpg" alt="Mariam wearing a black lace top" class="about__img" width="800" height="628" loading="lazy">
+
+                <div class="about__data">
+                    <h2 class="section__title">About me</h2>
+                    <p>I work across the whole path from first sketch to working page. That means I think about how a layout will be built while I'm designing it, and about how it should feel while I'm coding it.</p>
+                    <p>Most of my projects are mobile apps and marketing sites for food, travel, fitness and gaming.</p>
+
+                    <ul class="about__list">
+                        <li><i class="bx bx-check-circle" aria-hidden="true"></i>Interface design in Figma</li>
+                        <li><i class="bx bx-check-circle" aria-hidden="true"></i>Responsive HTML, CSS and JavaScript</li>
+                        <li><i class="bx bx-check-circle" aria-hidden="true"></i>Clickable prototypes for early feedback</li>
+                    </ul>
+
+                    <a href="#contact" class="button">Start a project</a>
+                </div>
+            </div>
+        </section>
+
+        <!--===== Qualification =====-->
+        <!-- TODO: replace the names and years with Mariam's real history -->
+        <section class="section" id="qualification">
+            <div class="container">
+                <h2 class="section__title">Experience and education</h2>
+
+                <div class="qualification__container">
+                    <div>
+                        <h3 class="qualification__heading"><i class="bx bx-briefcase" aria-hidden="true"></i>Experience</h3>
+                        <ol class="timeline">
+                            <li class="timeline__item">
+                                <h4>UI/UX Designer</h4>
+                                <p>Company name</p>
+                                <span>Year – Present</span>
+                            </li>
+                            <li class="timeline__item">
+                                <h4>Front-end Developer</h4>
+                                <p>Company name</p>
+                                <span>Year – Year</span>
+                            </li>
+                            <li class="timeline__item">
+                                <h4>Design Intern</h4>
+                                <p>Company name</p>
+                                <span>Year – Year</span>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h3 class="qualification__heading"><i class="bx bx-book" aria-hidden="true"></i>Education</h3>
+                        <ol class="timeline">
+                            <li class="timeline__item">
+                                <h4>Degree title</h4>
+                                <p>University name</p>
+                                <span>Year – Year</span>
+                            </li>
+                            <li class="timeline__item">
+                                <h4>UI/UX course</h4>
+                                <p>School name</p>
+                                <span>Year</span>
+                            </li>
+                            <li class="timeline__item">
+                                <h4>Web development course</h4>
+                                <p>School name</p>
+                                <span>Year</span>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== Skills =====-->
+        <section class="section" id="skills">
+            <div class="container">
+                <h2 class="section__title">Skills</h2>
+
+                <div class="skills__container">
+                    <div class="skills__tabs" role="tablist" aria-label="Skill areas">
+                        <button type="button" class="skills__tab" role="tab" id="tab-frontend" aria-controls="panel-frontend" aria-selected="true">
+                            <i class="uil uil-brackets-curly" aria-hidden="true"></i>
+                            <span><strong>Front-end</strong>Building the page</span>
+                        </button>
+                        <button type="button" class="skills__tab" role="tab" id="tab-design" aria-controls="panel-design" aria-selected="false" tabindex="-1">
+                            <i class="uil uil-swatchbook" aria-hidden="true"></i>
+                            <span><strong>Design</strong>Planning and visuals</span>
+                        </button>
+                        <button type="button" class="skills__tab" role="tab" id="tab-tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1">
+                            <i class="uil uil-wrench" aria-hidden="true"></i>
+                            <span><strong>Tools</strong>Everyday workflow</span>
+                        </button>
+                    </div>
+
+                    <div class="skills__content">
+                        <ul class="skills__panel" role="tabpanel" id="panel-frontend" aria-labelledby="tab-frontend" tabindex="0">
+                            <li><i class="bx bxl-html5" aria-hidden="true"></i><div><h3>HTML</h3><p>Clear, accessible page structure</p></div></li>
+                            <li><i class="bx bxl-css3" aria-hidden="true"></i><div><h3>CSS</h3><p>Responsive layouts and themes</p></div></li>
+                            <li><i class="bx bxl-javascript" aria-hidden="true"></i><div><h3>JavaScript</h3><p>Menus, filters and other interaction</p></div></li>
+                            <li><i class="bx bxl-react" aria-hidden="true"></i><div><h3>React</h3><p>Reusable interface components</p></div></li>
+                        </ul>
+                        <ul class="skills__panel" role="tabpanel" id="panel-design" aria-labelledby="tab-design" tabindex="0" hidden>
+                            <li><i class="bx bxl-figma" aria-hidden="true"></i><div><h3>Figma</h3><p>Screens, components and handover</p></div></li>
+                            <li><i class="bx bx-pencil" aria-hidden="true"></i><div><h3>Wireframing</h3><p>Settling the layout before the look</p></div></li>
+                            <li><i class="bx bx-palette" aria-hidden="true"></i><div><h3>Visual design</h3><p>Colour, type and spacing</p></div></li>
+                            <li><i class="bx bx-pointer" aria-hidden="true"></i><div><h3>Prototyping</h3><p>Clickable flows for early feedback</p></div></li>
+                        </ul>
+                        <ul class="skills__panel" role="tabpanel" id="panel-tools" aria-labelledby="tab-tools" tabindex="0" hidden>
+                            <li><i class="bx bxl-git" aria-hidden="true"></i><div><h3>Git</h3><p>Tracking every change</p></div></li>
+                            <li><i class="bx bxl-github" aria-hidden="true"></i><div><h3>GitHub</h3><p>Sharing and reviewing code</p></div></li>
+                            <li><i class="bx bxl-visual-studio" aria-hidden="true"></i><div><h3>VS Code</h3><p>Writing and debugging</p></div></li>
+                            <li><i class="bx bxl-adobe" aria-hidden="true"></i><div><h3>Adobe XD</h3><p>Working with existing XD files</p></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== Work =====-->
+        <!-- The popup reads its text from each card: title, data-description and data-type -->
+        <section class="section" id="work">
+            <div class="container">
+                <div class="work__header">
+                    <h2 class="section__title">Recent work</h2>
+
+                    <div class="work__filters" role="group" aria-label="Filter projects">
+                        <button type="button" class="work__filter" data-filter="all">All</button>
+                        <button type="button" class="work__filter" data-filter=".app">Apps</button>
+                        <button type="button" class="work__filter" data-filter=".web">Websites</button>
+                    </div>
+                </div>
+
+                <div class="work__container">
+                    <button type="button" class="work__card app" data-type="Mobile app" data-description="A dark dashboard app where designers enter head-to-head rounds, collect votes and compare their stats.">
+                        <img src="assets/img/work-1.webp" alt="" width="800" height="600" loading="lazy">
+                        <span class="work__title">Design Versus</span>
+                        <span class="work__type">Mobile app</span>
+                    </button>
+
+                    <button type="button" class="work__card app" data-type="Mobile app" data-description="An ordering app for a burger restaurant, with large product photos and a short path from menu to checkout.">
+                        <img src="assets/img/work-2.webp" alt="" width="800" height="600" loading="lazy">
+                        <span class="work__title">Burger House</span>
+                        <span class="work__type">Mobile app</span>
+                    </button>
+
+                    <button type="button" class="work__card app" data-type="Mobile app" data-description="A travel app for finding hotels, bookmarking places and booking a room by floor and number.">
+                        <img src="assets/img/work-3.webp" alt="" width="800" height="600" loading="lazy">
+                        <span class="work__title">Travel Booking</span>
+                        <span class="work__type">Mobile app</span>
+                    </button>
+
+                    <button type="button" class="work__card web" data-type="Website" data-description="A landing page for a training brand, built around one strong photo and a bold colour panel.">
+                        <img src="assets/img/work-4.webp" alt="" width="800" height="600" loading="lazy">
+                        <span class="work__title">Work Out</span>
+                        <span class="work__type">Website</span>
+                    </button>
+
+                    <button type="button" class="work__card app" data-type="Mobile app" data-description="A store for gamers to buy, sell and send points, with a wallet and a profile for each player.">
+                        <img src="assets/img/work-5.webp" alt="" width="800" height="600" loading="lazy">
+                        <span class="work__title">Points Up</span>
+                        <span class="work__type">Mobile app</span>
+                    </button>
+
+                    <button type="button" class="work__card app" data-type="Mobile app" data-description="A food delivery app with browsing by category, search filters and quick add-to-cart buttons.">
+                        <img src="assets/img/work-6.webp" alt="" width="800" height="600" loading="lazy">
+                        <span class="work__title">Food Bank</span>
+                        <span class="work__type">Mobile app</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Popup -->
+        <dialog class="popup" id="work-popup" aria-labelledby="popup-title">
+            <button type="button" class="popup__close" aria-label="Close project"><i class="bx bx-x" aria-hidden="true"></i></button>
+            <img src="assets/img/work-1.webp" alt="" class="popup__img" width="800" height="600">
+            <div class="popup__data">
+                <h3 class="popup__title" id="popup-title"></h3>
+                <p class="popup__type"></p>
+                <p class="popup__description"></p>
+            </div>
+        </dialog>
+
+        <!--===== Services =====-->
+        <section class="section" id="services">
+            <div class="container">
+                <h2 class="section__title">Services</h2>
+
+                <div class="services__container">
+                    <article class="services__item">
+                        <i class="uil uil-web-grid services__icon" aria-hidden="true"></i>
+                        <h3>UI/UX design</h3>
+                        <p>User flows, wireframes and finished screens, delivered as an organised Figma file.</p>
+                        <button type="button" class="services__button" aria-label="View more about UI/UX design">View more <i class="uil uil-arrow-right" aria-hidden="true"></i></button>
+                        <ul class="services__details" hidden>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>User flows and wireframes</li>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>Finished screens for every key page</li>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>A small set of reusable components</li>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>Notes for the developer</li>
+                        </ul>
+                    </article>
+                    <article class="services__item">
+                        <i class="uil uil-arrow services__icon" aria-hidden="true"></i>
+                        <h3>Front-end development</h3>
+                        <p>Fast, responsive pages in clean HTML, CSS and JavaScript that are easy to maintain.</p>
+                        <button type="button" class="services__button" aria-label="View more about Front-end development">View more <i class="uil uil-arrow-right" aria-hidden="true"></i></button>
+                        <ul class="services__details" hidden>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>Layouts for phone, tablet and desktop</li>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>Light and dark themes</li>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>Keyboard and screen reader support</li>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>Tidy code you can keep editing</li>
+                        </ul>
+                    </article>
+                    <article class="services__item">
+                        <i class="uil uil-mobile-android services__icon" aria-hidden="true"></i>
+                        <h3>Mobile app design</h3>
+                        <p>iOS and Android interfaces with a clickable prototype you can test before building.</p>
+                        <button type="button" class="services__button" aria-label="View more about Mobile app design">View more <i class="uil uil-arrow-right" aria-hidden="true"></i></button>
+                        <ul class="services__details" hidden>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>Screens for iOS and Android</li>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>A clickable prototype</li>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>Empty, loading and error states</li>
+                            <li><i class="uil uil-check-circle" aria-hidden="true"></i>Icons and images ready to export</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Modal: filled from the hidden list in each card -->
+        <dialog class="popup popup--small" id="services-modal" aria-labelledby="modal-title">
+            <button type="button" class="popup__close" aria-label="Close service"><i class="bx bx-x" aria-hidden="true"></i></button>
+            <div class="popup__data">
+                <h3 class="popup__title" id="modal-title"></h3>
+                <p class="popup__description"></p>
+                <ul class="modal__list"></ul>
+                <a href="#contact" class="button">Ask about this service</a>
+            </div>
+        </dialog>
+
+        <!--===== Testimonials =====-->
+        <!-- TODO: replace with real quotes and names before publishing -->
+        <section class="section" id="testimonials">
+            <div class="container">
+                <h2 class="section__title">What clients say</h2>
+
+                <div class="swiper testimonial__swiper">
+                    <div class="swiper-wrapper">
+                        <figure class="swiper-slide testimonial__card">
+                            <blockquote>Sample text. Add a short quote from your first client here, ideally about a specific result.</blockquote>
+                            <figcaption>
+                                <img src="assets/img/client1.jpg" alt="" width="500" height="500">
+                                <span><strong>Client name</strong>Role, company</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="swiper-slide testimonial__card">
+                            <blockquote>Sample text. Add a quote here about what it was like to work with you day to day.</blockquote>
+                            <figcaption>
+                                <img src="assets/img/client2.jpg" alt="" width="500" height="500">
+                                <span><strong>Client name</strong>Role, company</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="swiper-slide testimonial__card">
+                            <blockquote>Sample text. Add a quote here about the finished design and how users responded to it.</blockquote>
+                            <figcaption>
+                                <img src="assets/img/client3.jpg" alt="" width="500" height="500">
+                                <span><strong>Client name</strong>Role, company</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== Contact =====-->
+        <section class="section" id="contact">
+            <div class="contact__container container">
+                <div>
+                    <h2 class="section__title">Let's work together</h2>
+                    <p>Tell me what you're making and when you need it.</p>
+
+                    <!-- TODO: replace the email (also in the form below) and location -->
+                    <ul class="contact__list">
+                        <li><i class="bx bx-envelope" aria-hidden="true"></i><a href="mailto:hello@example.com">hello@example.com</a></li>
+                        <li><i class="bx bx-map" aria-hidden="true"></i>City, Country</li>
+                    </ul>
+                </div>
+
+                <form class="contact__form" id="contact-form" data-email="hello@example.com">
+                    <div class="contact__field">
+                        <input type="text" id="name" name="name" autocomplete="name" placeholder=" " required>
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="contact__field">
+                        <input type="email" id="email" name="email" autocomplete="email" placeholder=" " required>
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="contact__field contact__field--full">
+                        <textarea id="message" name="message" rows="6" placeholder=" " required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <div class="contact__field--full">
+                        <button type="submit" class="button">Write email <i class="bx bx-send" aria-hidden="true"></i></button>
+                        <p class="contact__status" role="status"></p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!--===== FOOTER =====-->
+    <footer class="footer">
+        <div class="footer__container container">
+            <p>&copy; <span id="year">2026</span> Mariam</p>
+            <div class="social">
+                <a href="#" class="social__link" aria-label="LinkedIn"><i class="bx bxl-linkedin" aria-hidden="true"></i></a>
+                <a href="#" class="social__link" aria-label="Dribbble"><i class="bx bxl-dribbble" aria-hidden="true"></i></a>
+                <a href="#" class="social__link" aria-label="Behance"><i class="bx bxl-behance" aria-hidden="true"></i></a>
+                <a href="#" class="social__link" aria-label="GitHub"><i class="bx bxl-github" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!--========== SCROLL UP ==========-->
+    <a href="#home" class="scrollup" id="scroll-up" aria-label="Back to top"><i class="bx bx-up-arrow-alt" aria-hidden="true"></i></a>
+
+    <!--========== MIXITUP FILTER ==========-->
+    <script src="assets/js/mixitup.min.js"></script>
+
+    <!--========== SWIPER JS ==========-->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+
+    <!--========== MAIN JS ==========-->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
